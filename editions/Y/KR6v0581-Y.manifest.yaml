@@ -1,0 +1,988 @@
+canonical_identifier: bkk:krp/KR6v0581/Y/v1
+canonical_location: https://kanripo.org/bkk/KR6v0581/Y/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 藥師經講記
+  identifiers:
+    krp: KR6v0581
+    cbeta: Y04n0004
+    cbeta_old_id: Y04n0004
+    authorityid: CA0008323
+    json_key: Y0004
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/Y/Y04/Y04n0004.xml
+    old_id: Y04n0004
+  edition:
+    short: 'Y'
+assets:
+  parts:
+  - {seq: 0, filename: KR6v0581_000-Y.yaml, hash: 'sha256:f17e7619c55c7519503512e61b68ed2edb6f36bd5d685394b3676769903b14b9'}
+  - {seq: 1, filename: KR6v0581_001-Y.yaml, hash: 'sha256:cd29ebc2b517feb2e5a8b4d5589c17a17527f78445652642618aae7122b9e341'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6v0581_000-Y.markers.yaml, hash: 'sha256:f846c9121819a6ac4c672ebc2fcd95a16cc70d6bfb1dd725289ce6a3114d21b2'}
+  - {seq: 1, role: markers, filename: assets/KR6v0581_001-Y.markers.yaml, hash: 'sha256:01d38746dfe32313976d013997064e564ec71a5874ed2c93ad2b5fe00187ea50'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6v0581_Y_001-juan-start
+    span:
+    - body
+    - 0
+    - 62438
+  label: 藥師琉璃光如來本願功德經講記
+  type: juan
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0581_Y_001-mulu-1
+    span:
+    - body
+    - 14
+    - 14
+  label: 懸論
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0581_Y_001-mulu-2
+    span:
+    - body
+    - 16
+    - 16
+  label: 一　敘緣起
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0581_Y_001-mulu-3
+    span:
+    - body
+    - 1499
+    - 1499
+  label: 二　釋經題
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0581_Y_001-mulu-4
+    span:
+    - body
+    - 6566
+    - 6566
+  label: 三　明翻譯
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0581_Y_001-mulu-5
+    span:
+    - body
+    - 8421
+    - 8421
+  label: 正釋
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0581_Y_001-mulu-6
+    span:
+    - body
+    - 8423
+    - 8423
+  label: 甲一　緣起分
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0581_Y_001-mulu-7
+    span:
+    - body
+    - 8428
+    - 8428
+  label: 乙一　敘事證信
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0581_Y_001-mulu-8
+    span:
+    - body
+    - 12389
+    - 12389
+  label: 乙二　禮請起說
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0581_Y_001-mulu-9
+    span:
+    - body
+    - 15349
+    - 15349
+  label: 甲二　正宗分
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0581_Y_001-mulu-10
+    span:
+    - body
+    - 15354
+    - 15354
+  label: 乙一　如來開示
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0581_Y_001-mulu-11
+    span:
+    - body
+    - 15360
+    - 15360
+  label: 丙一　依正行願
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0581_Y_001-mulu-12
+    span:
+    - body
+    - 15366
+    - 15366
+  label: 丁一　總標依正
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0581_Y_001-mulu-13
+    span:
+    - body
+    - 16415
+    - 16415
+  label: 丁二　別陳行願
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0581_Y_001-mulu-14
+    span:
+    - body
+    - 16421
+    - 16421
+  label: 戊一　行願
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0581_Y_001-mulu-15
+    span:
+    - body
+    - 16425
+    - 16425
+  label: 己一　總說
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0581_Y_001-mulu-16
+    span:
+    - body
+    - 17185
+    - 17185
+  label: 己二　別敘
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0581_Y_001-mulu-17
+    span:
+    - body
+    - 17189
+    - 17189
+  label: 庚一　生佛平等願
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0581_Y_001-mulu-18
+    span:
+    - body
+    - 18435
+    - 18435
+  label: 庚二　開曉事業願
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0581_Y_001-mulu-19
+    span:
+    - body
+    - 19207
+    - 19207
+  label: 庚三　無盡資生願
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0581_Y_001-mulu-20
+    span:
+    - body
+    - 19721
+    - 19721
+  label: 庚四　安立大道願
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0581_Y_001-mulu-21
+    span:
+    - body
+    - 20537
+    - 20537
+  label: 庚五　戒行清淨願
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0581_Y_001-mulu-22
+    span:
+    - body
+    - 21328
+    - 21328
+  label: 庚六　諸根具足願
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0581_Y_001-mulu-23
+    span:
+    - body
+    - 22411
+    - 22411
+  label: 庚七　身心康樂願
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0581_Y_001-mulu-24
+    span:
+    - body
+    - 23000
+    - 23000
+  label: 庚八　轉女成男願
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0581_Y_001-mulu-25
+    span:
+    - body
+    - 23648
+    - 23648
+  label: 庚九　回邪歸正願
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0581_Y_001-mulu-26
+    span:
+    - body
+    - 24310
+    - 24310
+  label: 庚十　從縛得脫願
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0581_Y_001-mulu-27
+    span:
+    - body
+    - 25121
+    - 25121
+  label: 庚十一　得妙飲食願
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0581_Y_001-mulu-28
+    span:
+    - body
+    - 25798
+    - 25798
+  label: 庚十二　得妙衣具願
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0581_Y_001-mulu-29
+    span:
+    - body
+    - 26146
+    - 26146
+  label: 己三　總結
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0581_Y_001-mulu-30
+    span:
+    - body
+    - 26887
+    - 26887
+  label: 戊二　果德
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0581_Y_001-mulu-31
+    span:
+    - body
+    - 26891
+    - 26891
+  label: 己一　說略指廣
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0581_Y_001-mulu-32
+    span:
+    - body
+    - 27241
+    - 27241
+  label: 己二　以西喻東
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0581_Y_001-mulu-33
+    span:
+    - body
+    - 27745
+    - 27745
+  label: 己三　以伴讚主
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0581_Y_001-mulu-34
+    span:
+    - body
+    - 28208
+    - 28208
+  label: 丁三　結勸往生
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0581_Y_001-mulu-35
+    span:
+    - body
+    - 28379
+    - 28379
+  label: 丙二　善巧方便
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0581_Y_001-mulu-36
+    span:
+    - body
+    - 28385
+    - 28385
+  label: 丁一　聞名憶念益
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0581_Y_001-mulu-37
+    span:
+    - body
+    - 28392
+    - 28392
+  label: 戊一　離惡益
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0581_Y_001-mulu-38
+    span:
+    - body
+    - 28397
+    - 28397
+  label: 己一　離慳悋貪惜惡
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0581_Y_001-mulu-39
+    span:
+    - body
+    - 29968
+    - 29968
+  label: 己二　離毀犯見慢惡
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0581_Y_001-mulu-40
+    span:
+    - body
+    - 31560
+    - 31560
+  label: 己三　離嫉妒誹謗惡
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0581_Y_001-mulu-41
+    span:
+    - body
+    - 32263
+    - 32263
+  label: 己四　離鬪訟咒詛惡
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0581_Y_001-mulu-42
+    span:
+    - body
+    - 33780
+    - 33780
+  label: 戊二　得善益
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0581_Y_001-mulu-43
+    span:
+    - body
+    - 33785
+    - 33785
+  label: 己一　得往生淨土益
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0581_Y_001-mulu-44
+    span:
+    - body
+    - 34998
+    - 34998
+  label: 己二　得上生天國益
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0581_Y_001-mulu-45
+    span:
+    - body
+    - 35223
+    - 35223
+  label: 己三　得還生人間益
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0581_Y_001-mulu-46
+    span:
+    - body
+    - 36054
+    - 36054
+  label: 己四　得轉生丈夫益
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0581_Y_001-mulu-47
+    span:
+    - body
+    - 36204
+    - 36204
+  label: 丁二　持咒治病益
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0581_Y_001-mulu-48
+    span:
+    - body
+    - 36211
+    - 36211
+  label: 戊一　由願觀苦
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0581_Y_001-mulu-49
+    span:
+    - body
+    - 36786
+    - 36786
+  label: 戊二　入定說咒
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0581_Y_001-mulu-50
+    span:
+    - body
+    - 38545
+    - 38545
+  label: 戊三　持咒滅苦
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0581_Y_001-mulu-51
+    span:
+    - body
+    - 38958
+    - 38958
+  label: 戊四　結勸受持
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0581_Y_001-mulu-52
+    span:
+    - body
+    - 39091
+    - 39091
+  label: 丁三　供養受持益
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0581_Y_001-mulu-53
+    span:
+    - body
+    - 39098
+    - 39098
+  label: 戊一　供養得護持益
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0581_Y_001-mulu-54
+    span:
+    - body
+    - 39106
+    - 39106
+  label: 己一　修供養行
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0581_Y_001-mulu-55
+    span:
+    - body
+    - 40052
+    - 40052
+  label: 己二　得護持益
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0581_Y_001-mulu-56
+    span:
+    - body
+    - 40058
+    - 40058
+  label: 庚一　曼殊護持
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0581_Y_001-mulu-57
+    span:
+    - body
+    - 40613
+    - 40613
+  label: 庚二　諸天護持
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0581_Y_001-mulu-58
+    span:
+    - body
+    - 42087
+    - 42087
+  label: 戊二　受持得加被益
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0581_Y_001-mulu-59
+    span:
+    - body
+    - 42095
+    - 42095
+  label: 己一　受持儀軌
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0581_Y_001-mulu-60
+    span:
+    - body
+    - 43089
+    - 43089
+  label: 己二　受持效益
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0581_Y_001-mulu-61
+    span:
+    - body
+    - 43095
+    - 43095
+  label: 庚一　獲福益
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0581_Y_001-mulu-62
+    span:
+    - body
+    - 44134
+    - 44134
+  label: 庚二　免難益
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0581_Y_001-mulu-63
+    span:
+    - body
+    - 44139
+    - 44139
+  label: 辛一　百怪出現難
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0581_Y_001-mulu-64
+    span:
+    - body
+    - 44592
+    - 44592
+  label: 辛二　一切怖畏難
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0581_Y_001-mulu-65
+    span:
+    - body
+    - 45373
+    - 45373
+  label: 辛三　內亂外患難
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0581_Y_001-mulu-66
+    span:
+    - body
+    - 45960
+    - 45960
+  label: 辛四　毀犯墮落難
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0581_Y_001-mulu-67
+    span:
+    - body
+    - 46755
+    - 46755
+  label: 辛五　女人生產難
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0581_Y_001-mulu-68
+    span:
+    - body
+    - 47932
+    - 47932
+  label: 丙三　德行叵思
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0581_Y_001-mulu-69
+    span:
+    - body
+    - 47938
+    - 47938
+  label: 丁一　信解難得
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0581_Y_001-mulu-70
+    span:
+    - body
+    - 47944
+    - 47944
+  label: 戊一　問答決定
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0581_Y_001-mulu-71
+    span:
+    - body
+    - 49618
+    - 49618
+  label: 戊二　信謗德失
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0581_Y_001-mulu-72
+    span:
+    - body
+    - 50150
+    - 50150
+  label: 戊三　信解希有
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0581_Y_001-mulu-73
+    span:
+    - body
+    - 50868
+    - 50868
+  label: 丁二　功德無盡
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0581_Y_001-mulu-74
+    span:
+    - body
+    - 51211
+    - 51211
+  label: 乙二　菩薩弘傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0581_Y_001-mulu-75
+    span:
+    - body
+    - 51217
+    - 51217
+  label: 丙一　開示弘通
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0581_Y_001-mulu-76
+    span:
+    - body
+    - 51223
+    - 51223
+  label: 丁一　救病難以延命
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0581_Y_001-mulu-77
+    span:
+    - body
+    - 51231
+    - 51231
+  label: 戊一　說延壽法
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0581_Y_001-mulu-78
+    span:
+    - body
+    - 51237
+    - 51237
+  label: 己一　起說
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0581_Y_001-mulu-79
+    span:
+    - body
+    - 51473
+    - 51473
+  label: 己二　正明
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0581_Y_001-mulu-80
+    span:
+    - body
+    - 51477
+    - 51477
+  label: 庚一　病患垂危
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0581_Y_001-mulu-81
+    span:
+    - body
+    - 51831
+    - 51831
+  label: 庚二　神識受報
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0581_Y_001-mulu-82
+    span:
+    - body
+    - 53014
+    - 53014
+  label: 庚三　作福續命
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0581_Y_001-mulu-83
+    span:
+    - body
+    - 53406
+    - 53406
+  label: 庚四　勵力行善
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0581_Y_001-mulu-84
+    span:
+    - body
+    - 53871
+    - 53871
+  label: 己三　結勸
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0581_Y_001-mulu-85
+    span:
+    - body
+    - 54023
+    - 54023
+  label: 戊二　明延壽儀
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0581_Y_001-mulu-86
+    span:
+    - body
+    - 54029
+    - 54029
+  label: 己一　問
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0581_Y_001-mulu-87
+    span:
+    - body
+    - 54250
+    - 54250
+  label: 己二　答
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0581_Y_001-mulu-88
+    span:
+    - body
+    - 55011
+    - 55011
+  label: 丁二　救國難以延命
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0581_Y_001-mulu-89
+    span:
+    - body
+    - 56502
+    - 56502
+  label: 丁三　救眾難以延命
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0581_Y_001-mulu-90
+    span:
+    - body
+    - 57002
+    - 57002
+  label: 丙二　問答釋疑
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0581_Y_001-mulu-91
+    span:
+    - body
+    - 58575
+    - 58575
+  label: 丙三　結勸修度
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0581_Y_001-mulu-92
+    span:
+    - body
+    - 59234
+    - 59234
+  label: 乙三　藥叉誓護
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0581_Y_001-mulu-93
+    span:
+    - body
+    - 61464
+    - 61464
+  label: 甲三　流通分
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0581_Y_001-mulu-94
+    span:
+    - body
+    - 61469
+    - 61469
+  label: 乙一　阿難問名
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0581_Y_001-mulu-95
+    span:
+    - body
+    - 61856
+    - 61856
+  label: 乙二　大眾奉行
+  type: mulu
+  level: 1
+hash: sha256:ed5852e0cc9ad9d453bb42d112c42d6e300ab3c66b3574f9274191b91c658bce

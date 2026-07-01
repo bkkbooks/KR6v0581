@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6v0581/y/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 藥師經講記
+  edition:
+    short: 'y'
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/Y/Y04/Y04n0004.xml
+    old_id: Y04n0004
+hash: sha256:f17e7619c55c7519503512e61b68ed2edb6f36bd5d685394b3676769903b14b9
