@@ -19,9 +19,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6v0581_000.yaml, hash: 'sha256:f17e7619c55c7519503512e61b68ed2edb6f36bd5d685394b3676769903b14b9'}
-  - {seq: 1, filename: KR6v0581_001.yaml, hash: 'sha256:056843c41a7ac7a8d787310f5643b8b65b7dc107c6efce013bad794463cffba5'}
+  - {seq: 1, filename: KR6v0581_001.yaml, hash: 'sha256:cd29ebc2b517feb2e5a8b4d5589c17a17527f78445652642618aae7122b9e341'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR6v0581_001.markers.yaml, hash: 'sha256:827ede8423bdd731d4646aa2b0e8a97cd2ea8963f6ba29be5e27e0b1a28daad6'}
+  - {seq: 0, role: markers, filename: assets/KR6v0581_000.markers.yaml, hash: 'sha256:0ec4c72529ef306291e5371d3f8569cb82dd4dfe72158b7d665002b29ba20b1d'}
+  - {seq: 1, role: markers, filename: assets/KR6v0581_001.markers.yaml, hash: 'sha256:0d08ba8666921f2978b4ca2c2c012576f209c534cd261a607e5c2d7a6b69838f'}
 table_of_contents:
 - ref:
     seq: 1
@@ -983,7 +984,4 @@ table_of_contents:
   label: 乙二　大眾奉行
   type: mulu
   level: 1
-hash: sha256:abe5e19ea345b6cc85870a81e7e91e9d5186f5dc06973b50469c7fa9110a45e3
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:15c43a6792ab2bb8a0f0ada0627dd8b11c474e2ccae7794dd145bc0c6d6afb1a
