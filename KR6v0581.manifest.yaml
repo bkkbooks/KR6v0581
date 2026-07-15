@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6v0581/v1
 canonical_location: https://kanripo.org/bkk/KR6v0581/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 藥師經講記
   source:
@@ -19,10 +19,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6v0581_000.yaml, hash: 'sha256:f17e7619c55c7519503512e61b68ed2edb6f36bd5d685394b3676769903b14b9'}
-  - {seq: 1, filename: KR6v0581_001.yaml, hash: 'sha256:cd29ebc2b517feb2e5a8b4d5589c17a17527f78445652642618aae7122b9e341'}
+  - {seq: 1, filename: KR6v0581_001.yaml, hash: 'sha256:e2e3b90ab914d9ab7e39d13eeca698180e0b9574a7ee54c1fa7ded996354f655'}
   markers:
   - {seq: 0, role: markers, filename: assets/KR6v0581_000.markers.yaml, hash: 'sha256:0ec4c72529ef306291e5371d3f8569cb82dd4dfe72158b7d665002b29ba20b1d'}
-  - {seq: 1, role: markers, filename: assets/KR6v0581_001.markers.yaml, hash: 'sha256:0d08ba8666921f2978b4ca2c2c012576f209c534cd261a607e5c2d7a6b69838f'}
+  - {seq: 1, role: markers, filename: assets/KR6v0581_001.markers.yaml, hash: 'sha256:e31bf25f4f4082a730278592ec8b9bd85ffa10f3dff2e8c39cf8a18efe424302'}
 table_of_contents:
 - ref:
     seq: 1
@@ -984,4 +984,7 @@ table_of_contents:
   label: 乙二　大眾奉行
   type: mulu
   level: 1
-hash: sha256:15c43a6792ab2bb8a0f0ada0627dd8b11c474e2ccae7794dd145bc0c6d6afb1a
+hash: sha256:a712204d94b393a9d976a152866b2e32924cd30b6a2f46a7ac01398912e9e142
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
