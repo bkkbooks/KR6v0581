@@ -22,7 +22,7 @@ assets:
   - {seq: 1, filename: KR6v0581_001.yaml, hash: 'sha256:e2e3b90ab914d9ab7e39d13eeca698180e0b9574a7ee54c1fa7ded996354f655'}
   markers:
   - {seq: 0, role: markers, filename: assets/KR6v0581_000.markers.yaml, hash: 'sha256:0ec4c72529ef306291e5371d3f8569cb82dd4dfe72158b7d665002b29ba20b1d'}
-  - {seq: 1, role: markers, filename: assets/KR6v0581_001.markers.yaml, hash: 'sha256:e31bf25f4f4082a730278592ec8b9bd85ffa10f3dff2e8c39cf8a18efe424302'}
+  - {seq: 1, role: markers, filename: assets/KR6v0581_001.markers.yaml, hash: 'sha256:f7c7d630ac0a3be9744f483d36c669d8f373d8d1ac46833a6d1bed91483049dc'}
 table_of_contents:
 - ref:
     seq: 1
@@ -984,7 +984,7 @@ table_of_contents:
   label: 乙二　大眾奉行
   type: mulu
   level: 1
-hash: sha256:a712204d94b393a9d976a152866b2e32924cd30b6a2f46a7ac01398912e9e142
+hash: sha256:cb348e28a10b14151c7aed9ff11f3ddc9f47e2f6d17044ad06f316550cf4e66b
 mappings:
 - canonical_identifier: bkk:mapping/variant-fold-v1
   hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
